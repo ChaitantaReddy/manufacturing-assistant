@@ -1,0 +1,7 @@
+id,station,description,status
+NC-001,Wiring,Harness bend radius below limit,open
+NC-002,Wiring,Missing connector label,open
+NC-003,Drilling,Oversize hole diameter,closed
+NC-004,Riveting,Cracked shop head on rivet,open
+NC-005,Sealing,Sealant batch number not recorded,closed
+NC-006,Wiring,Failed continuity test,closed
